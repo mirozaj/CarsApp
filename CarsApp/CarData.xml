@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<CarData>
+	<Car Name="Škoda Oktávia" SaleDate="2010-12-02" Price="500000" Vat="20" />
+	<Car Name="Škoda Felicia" SaleDate="2000-12-03" Price="210000" Vat="20" />
+	<Car Name="Škoda Fabia" SaleDate="2010-12-04" Price="350000" Vat="20" />
+	<Car Name="Škoda Oktávia" SaleDate="2010-12-04" Price="500000" Vat="20" />
+	<Car Name="Škoda Oktávia" SaleDate="2010-12-05" Price="500000" Vat="20" />
+	<Car Name="Škoda Fabia" SaleDate="2010-12-05" Price="350000" Vat="20" />
+	<Car Name="Škoda Fabia" SaleDate="2010-12-06" Price="350000" Vat="20" />
+	<Car Name="Škoda Forman" SaleDate="2000-12-04" Price="100000" Vat="19" />
+	<Car Name="Škoda Favorit" SaleDate="2000-12-05" Price="80000" Vat="19" />
+	<Car Name="Škoda Forman" SaleDate="2000-12-06" Price="100000" Vat="19" />
+	<Car Name="Škoda Felicia" SaleDate="2000-12-03" Price="210000" Vat="19" />
+	<Car Name="Škoda Felicia" SaleDate="2000-12-02" Price="210000" Vat="19" />
+	<Car Name="Škoda Oktávia" SaleDate="2010-12-07" Price="500000" Vat="20" />
+</CarData>
+
+

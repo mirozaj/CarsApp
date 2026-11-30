@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="CarsApp.Business.Tests/CarsApp.Business.Tests.csproj" />
+  <Project Path="CarsApp.Business/CarsApp.Business.csproj" />
+  <Project Path="CarsApp/CarsApp.csproj" />
+</Solution>

@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<CarData>
+	<Car Name="Fabia" SaleDate="2026-11-28" Price="-100" Vat="20" />
+</CarData>

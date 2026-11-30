@@ -1,0 +1,15 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="..\CarsApp\CarData.xsl">
+      <LogicalName>CarsApp.Business.Xml.CarDataValidation.xsl</LogicalName>
+    </EmbeddedResource>
+  </ItemGroup>
+
+</Project>
