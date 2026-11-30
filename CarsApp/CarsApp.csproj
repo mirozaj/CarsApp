@@ -10,6 +10,13 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <Compile Remove="WrongFiles\**" />
+    <EmbeddedResource Remove="WrongFiles\**" />
+    <None Remove="WrongFiles\**" />
+    <Page Remove="WrongFiles\**" />
+  </ItemGroup>
+
+  <ItemGroup>
     <None Remove="caricon.png" />
   </ItemGroup>
 
@@ -27,10 +34,6 @@
     <None Update="CarData.xml">
       <CopyToOutputDirectory>Never</CopyToOutputDirectory>
     </None>
-  </ItemGroup>
-
-  <ItemGroup>
-    <Folder Include="WrongFiles\" />
   </ItemGroup>
 
 </Project>
